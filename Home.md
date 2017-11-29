@@ -5,3 +5,9 @@ Bandit Structured Prediction for Neural Sequence-to-Sequence Learning (https://a
 The stochastic choice, in our case on inputs and outputs, introduces noise that leads to slower convergence and degrades performance. In the following, we explain how antithetic and additive control variate techniques from Monte Carlo simulation (Ross, 2013) can be used to remedy these problems. The idea of additive control variates is to augment a random variable X whose expectation is 
 
 ![](https://user-images.githubusercontent.com/6012792/33388938-39c51934-d4e6-11e7-995c-36aa1e1459c8.png)
+
+
+
+Learning to skim https://arxiv.org/pdf/1704.06877.pdf
+
+https://user-images.githubusercontent.com/6012792/33390835-facb7376-d4eb-11e7-8b55-0c4532d7e293.png
