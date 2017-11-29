@@ -9,4 +9,4 @@ The stochastic choice, in our case on inputs and outputs, introduces noise that 
 
 
 Learning to skim https://arxiv.org/pdf/1704.06877.pdf
-
+![](https://user-images.githubusercontent.com/6012792/33390882-16856e78-d4ec-11e7-82a4-7a87836f9eb1.png)
