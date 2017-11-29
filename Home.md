@@ -10,3 +10,11 @@ The stochastic choice, in our case on inputs and outputs, introduces noise that 
 
 Learning to skim https://arxiv.org/pdf/1704.06877.pdf
 ![](https://user-images.githubusercontent.com/6012792/33390882-16856e78-d4ec-11e7-82a4-7a87836f9eb1.png)
+
+
+
+To process human feedback, Reinforcement Learning for Bandit Neural Machine Translation with
+Simulated Human Feedback, https://arxiv.org/pdf/1707.07402.pdf
+
+![](https://user-images.githubusercontent.com/6012792/33391498-18fe42a4-d4ee-11e7-9043-aa13b03e8d6d.png)
+
